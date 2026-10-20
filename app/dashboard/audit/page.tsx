@@ -13,6 +13,7 @@ export default async function AuditPage() {
     .select('id, name')
 
   // Fetch distinct actions for the filter
+  //improve log actions(distinction)
   const { data: actions } = await supabase
     .from('audit_logs')
     .select('action')
