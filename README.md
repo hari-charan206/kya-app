@@ -69,6 +69,7 @@ NEXT_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key
 
 ### 3. Run the Development Server
 
+
 Start the local development server:
 
 ```bash
